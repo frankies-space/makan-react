@@ -53,7 +53,7 @@ export function HeroSection() {
             <div className="relative w-80 lg:w-[26rem] xl:w-[30rem]">
               <div className="absolute inset-[10%] rounded-full bg-primary/25 blur-[80px]" />
               <video
-                src="/logo-anim-hero.mp4"
+                src="/Makan-Yawn.mp4"
                 autoPlay
                 loop
                 muted

@@ -14,7 +14,7 @@ export const translations = {
       title: "MAKAN Engineering",
       tagline: "Datacenter Engineering – Layer 1 ICT Infrastructuur",
       subtitle:
-        "Professioneel datacenter engineering vanuit Nederland. Van RemoteHands tot complete Rack & Stack projecten — met Nederlandse precisie en betrouwbaarheid.",
+        "Professioneel datacenter engineering vanuit Nederland. Van RemoteHands tot complete Rack & Stack projecten, met Nederlandse precisie en betrouwbaarheid.",
       cta: "Neem contact op",
       ctaSecondary: "Onze diensten",
     },
@@ -34,7 +34,7 @@ export const translations = {
         {
           title: "RemoteHands",
           description:
-            "Onze technici voeren op locatie hands-on werkzaamheden uit in datacenters: kabelen, troubleshooten, hardware vervangen, in- en uitbouwen van apparatuur en visuele inspecties — op afroep en binnen afgesproken responstijden.",
+            "Onze technici voeren op locatie hands-on werkzaamheden uit in datacenters: kabelen, troubleshooten, hardware vervangen, in- en uitbouwen van apparatuur en visuele inspecties, op afroep en binnen afgesproken responstijden.",
         },
         {
           title: "Project Basis Werken",
@@ -55,7 +55,7 @@ export const translations = {
         "Onze missie is om datacenters en ICT-infrastructuren te ondersteunen met technisch vakmanschap van de hoogste kwaliteit, uitgevoerd volgens de Nederlandse norm voor werkkwaliteit, veiligheid en redundantie. Wij willen voor onze klanten dé betrouwbare partner zijn voor alle Layer 1-werkzaamheden: van een snelle RemoteHands-interventie tot een volledig Rack & Stack project, uitgevoerd met precisie, transparantie en zonder gedoe.",
       visionTitle: "Visie",
       visionText:
-        "MAKAN Engineering ziet een toekomst waarin datacenterinfrastructuur steeds kritischer en complexer wordt, en waarin redundantie, uptime en kwaliteit van uitvoering doorslaggevend zijn voor het succes van onze klanten. Wij streven ernaar om hierin de standaard te zetten: door te blijven investeren in vakmanschap, processen en kwaliteitsborging, en door onze dienstverlening zo in te richten dat klanten — ongeacht waar ter wereld — kunnen rekenen op dezelfde Nederlandse precisie en betrouwbaarheid.",
+        "MAKAN Engineering ziet een toekomst waarin datacenterinfrastructuur steeds kritischer en complexer wordt, en waarin redundantie, uptime en kwaliteit van uitvoering doorslaggevend zijn voor het succes van onze klanten. Wij streven ernaar om hierin de standaard te zetten: door te blijven investeren in vakmanschap, processen en kwaliteitsborging, en door onze dienstverlening zo in te richten dat klanten, ongeacht waar ter wereld, kunnen rekenen op dezelfde Nederlandse precisie en betrouwbaarheid.",
     },
     quality: {
       title: "Kwaliteit, Norm & Redundantie",
@@ -78,7 +78,7 @@ export const translations = {
         "Onze primaire focus ligt op Nederlandse klanten in de ICT- en datacentersector. Wij kennen de lokale markt, normen en verwachtingen, en kunnen snel en flexibel inspelen op vragen vanuit datacenters door heel Nederland.",
       intlTitle: "Internationale klanten",
       intlText:
-        "Daarnaast staan wij open voor internationale klanten die kwaliteit en betrouwbaarheid zoeken in een Nederlandse aanpak: duidelijke afspraken, professionele uitvoering en resultaat — zonder gedoe. MAKAN Engineering biedt deze klanten de zekerheid van Nederlandse werkkwaliteit, ook wanneer hun infrastructuur zich in het buitenland bevindt.",
+        "Daarnaast staan wij open voor internationale klanten die kwaliteit en betrouwbaarheid zoeken in een Nederlandse aanpak: duidelijke afspraken, professionele uitvoering en resultaat, zonder gedoe. MAKAN Engineering biedt deze klanten de zekerheid van Nederlandse werkkwaliteit, ook wanneer hun infrastructuur zich in het buitenland bevindt.",
     },
     sectors: {
       title: "Sectoren",
@@ -94,7 +94,7 @@ export const translations = {
       title: "Ervaring & Datacenters",
       intro:
         "MAKAN Engineering heeft door heel Nederland werkzaamheden uitgevoerd in diverse grote en toonaangevende datacenters, waaronder:",
-      items: ["Equinix", "Digital Realty", "Global Switch", "NIKHEF", "maincubes"],
+      items: ["Equinix", "Digital Realty", "Global Switch", "NIKHEF", "Maincubes"],
       outro:
         "En nog vele andere datacenterlocaties. Deze ervaring met uiteenlopende omgevingen, standaarden en klanteisen stelt ons in staat om snel te schakelen en op elke locatie volgens dezelfde hoge kwaliteitsnorm te werken.",
     },
@@ -107,7 +107,7 @@ export const translations = {
       messageLabel: "Bericht",
       submit: "Verstuur bericht",
       email: "info@makan-engineering.nl",
-      phone: "+31 (0)20 000 0000",
+      phone: "+31 (0)6 36378460",
     },
     footer: {
       tagline: "Datacenter Engineering – Layer 1 ICT Infrastructuur",
@@ -127,7 +127,7 @@ export const translations = {
       title: "MAKAN Engineering",
       tagline: "Datacenter Engineering – Layer 1 ICT Infrastructure",
       subtitle:
-        "Professional datacenter engineering from the Netherlands. From RemoteHands to complete Rack & Stack projects — with Dutch precision and reliability.",
+        "Professional datacenter engineering from the Netherlands. From RemoteHands to complete Rack & Stack projects, with Dutch precision and reliability.",
       cta: "Get in touch",
       ctaSecondary: "Our services",
     },
@@ -147,7 +147,7 @@ export const translations = {
         {
           title: "RemoteHands",
           description:
-            "Our technicians perform hands-on work on-site in datacenters: cabling, troubleshooting, hardware replacement, equipment installation and removal, and visual inspections — on call and within agreed response times.",
+            "Our technicians perform hands-on work on-site in datacenters: cabling, troubleshooting, hardware replacement, equipment installation and removal, and visual inspections, on call and within agreed response times.",
         },
         {
           title: "Project-Based Work",
@@ -191,7 +191,7 @@ export const translations = {
         "Our primary focus is on Dutch clients in the ICT and datacenter sector. We know the local market, standards, and expectations, and can respond quickly and flexibly to requests from datacenters across the Netherlands.",
       intlTitle: "International clients",
       intlText:
-        "We also welcome international clients seeking quality and reliability with a Dutch approach: clear agreements, professional execution, and results — without hassle. MAKAN Engineering offers these clients the assurance of Dutch work quality, even when their infrastructure is located abroad.",
+        "We also welcome international clients seeking quality and reliability with a Dutch approach: clear agreements, professional execution, and results, without hassle. MAKAN Engineering offers these clients the assurance of Dutch work quality, even when their infrastructure is located abroad.",
     },
     sectors: {
       title: "Sectors",
@@ -207,7 +207,7 @@ export const translations = {
       title: "Experience & Datacenters",
       intro:
         "MAKAN Engineering has performed work across the Netherlands in various major and leading datacenters, including:",
-      items: ["Equinix", "Digital Realty", "Global Switch", "NIKHEF", "maincubes"],
+      items: ["Equinix", "Digital Realty", "Global Switch", "NIKHEF", "Maincubes"],
       outro:
         "And many other datacenter locations. This experience with diverse environments, standards, and client requirements enables us to adapt quickly and work to the same high quality standard at every location.",
     },
@@ -220,7 +220,7 @@ export const translations = {
       messageLabel: "Message",
       submit: "Send message",
       email: "info@makan-engineering.nl",
-      phone: "+31 (0)20 000 0000",
+      phone: "+31 (0)6 36378460",
     },
     footer: {
       tagline: "Datacenter Engineering – Layer 1 ICT Infrastructure",
