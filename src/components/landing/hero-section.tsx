@@ -48,9 +48,9 @@ export function HeroSection() {
             </div>
           </div>
 
-          {/* Animated logo video — visible at md+ */}
-          <div className="hidden md:flex items-center justify-center">
-            <div className="relative w-80 lg:w-[26rem] xl:w-[30rem]">
+          {/* Animated logo video */}
+          <div className="flex items-center justify-center">
+            <div className="relative w-56 sm:w-72 md:w-80 lg:w-[26rem] xl:w-[30rem]">
               <div className="absolute inset-[10%] rounded-full bg-primary/25 blur-[80px]" />
               <video
                 src="/Makan-Yawn.mp4"
