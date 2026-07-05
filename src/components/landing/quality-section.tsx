@@ -17,6 +17,23 @@ export function QualitySection() {
             </div>
             <h2 className="text-3xl font-bold tracking-tight sm:text-4xl lg:text-5xl">{t.quality.title}</h2>
             <p className="mt-4 text-sm leading-relaxed text-muted-foreground sm:text-base">{t.quality.intro}</p>
+
+            <div className="mt-8 inline-flex items-center gap-4 rounded-2xl border border-border/60 bg-card p-4 shadow-sm">
+              <img
+                src="/cdcp-badge.webp"
+                alt="CDCP Certified"
+                width={713}
+                height={699}
+                loading="lazy"
+                decoding="async"
+                className="h-20 w-20 drop-shadow-sm"
+              />
+              <div>
+                <p className="text-sm font-semibold text-foreground">CDCP® Gecertificeerd</p>
+                <p className="text-xs text-muted-foreground mt-0.5">EPI Data Centre Management</p>
+                <p className="text-xs text-muted-foreground">Certified by EXIN</p>
+              </div>
+            </div>
           </div>
 
           <div className="space-y-2.5">

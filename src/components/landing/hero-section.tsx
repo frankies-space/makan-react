@@ -46,10 +46,11 @@ export function HeroSection() {
                 <a href="#diensten">{t.hero.ctaSecondary}</a>
               </Button>
             </div>
+
           </div>
 
-          {/* Animated logo video */}
-          <div className="flex items-center justify-center">
+          {/* Animated logo video + CDCP badge */}
+          <div className="flex flex-col items-center justify-center gap-4">
             <div className="relative w-56 sm:w-72 md:w-80 lg:w-[26rem] xl:w-[30rem]">
               <div className="absolute inset-[10%] rounded-full bg-primary/25 blur-[80px]" />
               <video
@@ -60,6 +61,21 @@ export function HeroSection() {
                 playsInline
                 className="relative w-full mix-blend-multiply dark:mix-blend-screen"
               />
+            </div>
+            <div className="flex items-center gap-3">
+              <img
+                src="/cdcp-badge.webp"
+                alt="CDCP Certified Data Centre Professional"
+                width={713}
+                height={699}
+                decoding="async"
+                className="h-16 w-16 sm:h-20 sm:w-20 drop-shadow-md"
+              />
+              <div>
+                <p className="text-xs font-semibold text-foreground">CDCP® Certified</p>
+                <p className="text-xs text-muted-foreground">EPI Data Centre Management</p>
+                <p className="text-xs text-muted-foreground">Certified by EXIN</p>
+              </div>
             </div>
           </div>
         </div>
